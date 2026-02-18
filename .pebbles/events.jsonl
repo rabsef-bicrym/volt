@@ -73,3 +73,10 @@
 {"type":"comment","timestamp":"2026-02-18T05:35:11.301737Z","issue_id":"volt-0c2.7","payload":{"body":"Hook contract: pre-response cues are produced from off-context retrieval only, topK=3 default, and each cue must include stable pointer IDs for sub-agent expansion."}}
 {"type":"comment","timestamp":"2026-02-18T05:37:10.680982Z","issue_id":"volt-0c2.1","payload":{"body":"Implemented Dolt schema/migration primitives for summary level/type metadata, archive lineage pointers, and qmd retrieval mapping fields. Added idempotent backfill for legacy leaf/condensed rows, new db helpers for lineage traversal/off-context metadata, and mirrored multi-tenant schema bootstrapping. Added/updated tests in summary/context suites for level/type mapping and lineage metadata APIs. Verification: bun x tsc --noEmit (pass); bun test test/session/lcm/summary.test.ts (pass); context integration test hangs in this environment during embedded postgres readiness."}}
 {"type":"close","timestamp":"2026-02-18T05:37:14.551228Z","issue_id":"volt-0c2.1","payload":{}}
+{"type":"status_update","timestamp":"2026-02-18T05:44:06.241598Z","issue_id":"volt-0c2.2","payload":{"status":"in_progress"}}
+{"type":"close","timestamp":"2026-02-18T05:52:10.124925Z","issue_id":"volt-0c2.2","payload":{}}
+{"type":"status_update","timestamp":"2026-02-18T05:56:21.369346Z","issue_id":"volt-0c2.2","payload":{"status":"in_progress"}}
+{"type":"close","timestamp":"2026-02-18T05:57:41.277278Z","issue_id":"volt-0c2.2","payload":{}}
+{"type":"status_update","timestamp":"2026-02-18T05:59:23.304591Z","issue_id":"volt-0c2.2","payload":{"status":"in_progress"}}
+{"type":"status_update","timestamp":"2026-02-18T05:59:45.490378Z","issue_id":"volt-0c2.2","payload":{"status":"in_progress"}}
+{"type":"close","timestamp":"2026-02-18T06:00:03.213664Z","issue_id":"volt-0c2.2","payload":{}}
