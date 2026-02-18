@@ -86,3 +86,8 @@
 {"type":"close","timestamp":"2026-02-18T06:12:57.016744Z","issue_id":"volt-0c2.3","payload":{}}
 {"type":"status_update","timestamp":"2026-02-18T06:42:04.226899Z","issue_id":"volt-0c2.5","payload":{"status":"in_progress"}}
 {"type":"close","timestamp":"2026-02-18T06:50:17.421637Z","issue_id":"volt-0c2.5","payload":{}}
+{"type":"status_update","timestamp":"2026-02-18T06:58:49.34267Z","issue_id":"volt-0c2.6","payload":{"status":"in_progress"}}
+{"type":"status_update","timestamp":"2026-02-18T07:04:36.593477Z","issue_id":"volt-0c2.6","payload":{"status":"in_progress"}}
+{"type":"status_update","timestamp":"2026-02-18T07:05:14.385136Z","issue_id":"volt-0c2.6","payload":{"status":"open"}}
+{"type":"status_update","timestamp":"2026-02-18T07:09:23.026345Z","issue_id":"volt-0c2.6","payload":{"status":"in_progress"}}
+{"type":"close","timestamp":"2026-02-18T07:19:35.246317Z","issue_id":"volt-0c2.6","payload":{}}
